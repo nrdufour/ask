@@ -34,7 +34,7 @@ RUN ./ask version
 RUN ./ask init -r /ask-data
 
 # -----------------------------------------------------------------------------
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Re-declare ARGs so they're available in this stage
 ARG IMAGE_SOURCE
