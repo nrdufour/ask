@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/mattn/go-sqlite3 v1.14.53
-	github.com/ringsaturn/tzf/v2 v2.3.0
+	github.com/ringsaturn/tzf/v2 v2.3.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 )
@@ -27,7 +27,7 @@ require (
 	github.com/kevinburke/ssh_config v1.2.0 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.4 // indirect
 	github.com/pjbgf/sha1cd v0.8.0 // indirect
-	github.com/ringsaturn/tzf-dist v0.0.2026-f // indirect
+	github.com/ringsaturn/tzf-dist v0.0.2026-f-fix1 // indirect
 	github.com/sagikazarmark/locafero v0.11.0 // indirect
 	github.com/sergi/go-diff v1.3.2-0.20230802210424-5b0b94c5c0d3 // indirect
 	github.com/skeema/knownhosts v1.3.1 // indirect
